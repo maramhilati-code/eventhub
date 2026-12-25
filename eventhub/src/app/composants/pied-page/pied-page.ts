@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-pied-page',
-  styleUrl: './pied-page.css',
+  imports: [],
   templateUrl: './pied-page.html',
+  styleUrl: './pied-page.css',
 })
 export class PiedPage {}

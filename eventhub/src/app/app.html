@@ -332,6 +332,20 @@
   </div>
 </main>
 
+<app-en-tete></app-en-tete>
+
+<main>
+  <router-outlet />
+</main>
+
+@defer (on viewport) {
+  <app-pied-page></app-pied-page>
+} @placeholder {
+  <div>...</div>
+} @loading {
+  <p>Chargement...</p>
+}
+
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->

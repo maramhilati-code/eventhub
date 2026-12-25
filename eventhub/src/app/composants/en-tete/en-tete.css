@@ -1,0 +1,6 @@
+header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  padding: 12px 24px; background: #1b1b2f; color: #fff; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+a.actif { background: #3b3bb3; }
+button { margin-left: 8px; }
