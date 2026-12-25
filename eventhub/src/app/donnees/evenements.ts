@@ -1,0 +1,28 @@
+import { Evenement } from '../modeles/evenement';
+
+export const EVENEMENTS: Evenement[] = [
+  { id: 1, titre: 'Atelier Arduino', description: 'Initiation à Arduino et aux capteurs, avec montage en binôme.',
+    categorie: 'atelier', club: 'Club Robotique', date: new Date('2027-01-16T14:00'), lieu: 'Labo IoT',
+    capacite: 20, placesReservees: 8, gratuit: true },
+  { id: 2, titre: 'Conférence IA', description: "L'intelligence artificielle et les métiers de demain.",
+    categorie: 'conference', club: 'Club Informatique', date: new Date('2027-01-21T10:00'), lieu: 'Amphi A',
+    capacite: 150, placesReservees: 60, gratuit: true },
+  { id: 3, titre: 'Hackathon ISET', description: 'Vingt-quatre heures pour créer une application utile au campus.',
+    categorie: 'competition', club: 'Club Informatique', date: new Date('2027-02-06T09:00'), lieu: 'Bibliothèque',
+    capacite: 40, placesReservees: 40, gratuit: false },
+  { id: 4, titre: 'Sortie à Zaghouan', description: 'Randonnée et visite du temple des eaux.',
+    categorie: 'sortie', club: 'Club Sport', date: new Date('2027-02-14T08:00'), lieu: 'Parking principal',
+    capacite: 30, placesReservees: 29, gratuit: false },
+  { id: 5, titre: 'Pitch ton idée', description: 'Présentez votre projet de startup devant un jury.',
+    categorie: 'competition', club: 'Club Entrepreneuriat', date: new Date('2027-02-20T13:00'), lieu: 'Salle B12',
+    capacite: 25, placesReservees: 21, gratuit: true },
+  { id: 6, titre: 'Atelier Git et GitHub', description: 'Branches, commits et travail collaboratif.',
+    categorie: 'atelier', club: 'Club Informatique', date: new Date('2026-11-12T14:00'), lieu: 'Salle TP 3',
+    capacite: 24, placesReservees: 18, gratuit: true },
+  { id: 7, titre: 'Tournoi de football', description: 'Tournoi inter-départements par équipes de cinq.',
+    categorie: 'competition', club: 'Club Sport', date: new Date('2027-03-06T09:30'), lieu: 'Stade',
+    capacite: 60, placesReservees: 35, gratuit: false },
+  { id: 8, titre: 'Conférence Cybersécurité', description: 'Bonnes pratiques pour protéger ses comptes et ses données.',
+    categorie: 'conference', club: 'Club Informatique', date: new Date('2027-03-18T11:00'), lieu: 'Amphi B',
+    capacite: 100, placesReservees: 12, gratuit: true },
+];
