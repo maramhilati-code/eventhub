@@ -1,1 +1,6 @@
-<p>badge-categorie works!</p>
+@switch (categorie()) {
+  @case ('atelier') { <span class="badge atelier">{{ categorie() | uppercase }}</span> }
+  @case ('conference') { <span class="badge conference">{{ categorie() | uppercase }}</span> }
+  @case ('competition') { <span class="badge competition">{{ categorie() | uppercase }}</span> }
+  @case ('sortie') { <span class="badge sortie">{{ categorie() | uppercase }}</span> }
+}

@@ -1,0 +1,5 @@
+.carte { height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+.lien { color: inherit; text-decoration: none; }
+h2 { font-size: 1.15rem; margin: 10px 0 6px; }
+p { margin: 4px 0; }
+.termine { opacity: 0.5; filter: grayscale(1); }

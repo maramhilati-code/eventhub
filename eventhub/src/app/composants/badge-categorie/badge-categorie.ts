@@ -1,9 +1,13 @@
-import { Component } from '@angular/core';
+import { UpperCasePipe } from '@angular/common';
+import { Component, input } from '@angular/core';
+import { Categorie } from '../../modeles/evenement';
 
 @Component({
-  imports: [],
   selector: 'app-badge-categorie',
-  styleUrl: './badge-categorie.css',
+  imports: [UpperCasePipe],
   templateUrl: './badge-categorie.html',
+  styleUrl: './badge-categorie.css',
 })
-export class BadgeCategorie {}
+export class BadgeCategorie {
+  categorie = input.required<Categorie>();
+}
